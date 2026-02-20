@@ -1,0 +1,860 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+body{
+    font-family: Arial, sans-serif;;
+}
+header{
+    background-image: url(../image/back-1134x680.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+header:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(182, 37, 25, 0.7);
+
+}
+header .container{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     position: absolute;
+     z-index: 402;
+     width: 100%;
+     background-color: rgba(219, 219, 219, 0.1);
+     color: white;
+}
+.container .logo img{
+    width: 25%;
+    margin-left: 20px;
+}
+.container .item ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.container .item ul li{
+    font-size: 14px;
+    transition: 0.2s all ;
+    cursor: pointer;
+    width: 150px;
+    height: 90px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.container .item ul .Home::before{
+    content: "01.";
+    color: #fff;
+    position: absolute;
+    top: 27%;
+    left: 36.5%;
+    font-size: 10px;
+}
+.container .item ul .Clients::before{
+    content: "02.";
+    color: #fff;
+    position: absolute;
+    top: 27%;
+    left: 46.7%;
+    font-size: 10px;
+}
+.container .item ul .blog::before{
+    content: "03.";
+    color: #fff;
+    position: absolute;
+    top: 27%;
+    left: 57.9%;
+    font-size: 10px;
+}
+.container .item ul .New-Releases::before{
+    content: "04.";
+    color: #fff;
+    position: absolute;
+    top: 27%;
+    left:66.5%;
+    font-size: 10px;
+}
+.container .item ul li:hover{
+     background-color: rgba(219, 219, 219, 0.1);
+}
+.container .icons {
+    font-size: 18px;
+    display: flex;
+    gap: 13px;
+    margin-right: 40px;
+}
+.content{
+    display: flex;
+    position: relative;
+    z-index: 401;
+    align-items: center;
+    gap: 20px;
+    height: 100vh;
+    color: white;
+    padding: 40px;
+}
+.content .Arrow-l{
+    font-size: 25px;
+    margin-top: 16px;
+    transition: 0.5s all ease-in-out;
+}
+.content .Arrow-l:hover{
+    transform: translateX(-20px);
+}
+.content .text{
+    width: 60%;
+}
+.content h2{
+   margin-bottom: 10px;
+   font-size: 20px;
+}
+.content h1{
+   width:33%;
+   font-size: 55px;
+   margin-bottom: 20px;
+}
+.content h3{
+    width: 68%;
+}
+.content .Arrow-r{
+    font-size: 25px;
+    margin-top: 16px;
+    transition: 0.3s all ease-in-out;
+}
+.content .Arrow-r:hover{
+    transform: translateX(20px);
+}
+.content .btn{
+    background-color: white;
+    color: black;
+    padding: 15px;
+    width: 20%;
+    text-align: center;
+    margin-top: 10px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.content .btn:hover{
+     background-color: rgba(219, 219, 219, 0.1);
+}
+.style{
+    padding:15px 0 0 50px;
+    margin-bottom: 80px;
+}
+.style p{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.style h3{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.style-list{
+    display: flex;
+    gap: 10px;
+}
+.sport{
+    background-image: url(../image/back-1134x680.jpg);
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.sport .overlay{
+    background-color: rgba(182, 37, 25, 0.7);
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.overlay .details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+.overlay .details .text2{
+    margin: 0 0 10px 60px;
+}
+.overlay .details .text2 h2{
+    font-size: 30px;
+}
+.details .favorite{
+    width: 57%;
+    transform: translateX(14%);
+    font-size: 17px;
+}
+.details .favorite .text3{
+    display: flex;
+    gap: 20px;
+}
+.details .favorite .text4{
+    display: flex;
+    gap: 2px;
+    transform: translateX(13%);
+    margin-top: 25px;
+    font-size: 15px;
+}
+.details .favorite .text4 h2{
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.details .favorite .text4 h2:hover{
+    color: rgba(219, 219, 219, 0.1);
+}
+.details .favorite .text4 span{
+    transition: 0.3s all;
+    cursor: pointer;
+    font-size: 25px;
+    margin-top: 3px;
+}
+.details .favorite .text4 span:hover{
+    transform: translateX(20px);
+}
+
+.image-sport img{
+    width: 100%;
+    height: 100%;
+}
+.type{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.type img{
+    width: 100px;
+    opacity: 0.4;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.type img:hover{
+    opacity: 1;
+}
+.Blog{
+    background-color: #EEEEEE;
+    padding: 40px;
+    margin-bottom: 90px;
+}
+.Blog>h3{
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+.Blog>h2{
+    font-size:30px;
+    margin-bottom: 30px;
+}
+.Blog .About{
+    display: flex;
+    gap: 50px;
+    position: relative;
+}
+.Blog .About .Design-Better::after{
+    content: "August 25, 2021";
+    position: absolute;
+    top: 8%;
+    left: 25%;
+    transform: rotate(90deg);
+}
+.Blog .About .Design-Better h2{
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.Blog .About .Design-Better>p{
+    font-size: 10px;
+    margin-bottom: 15px;
+}
+.Blog .About .Brand-Look::after{
+    content: "August 25, 2021";
+    position: absolute;
+    top: 8%;
+    left: 57%;
+    transform: rotate(90deg);
+}
+.Blog .About .Brand-Look h2{
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.Blog .About .Brand-Look>p{
+    font-size: 10px;
+    margin-bottom: 15px;
+}
+.Blog .About .Healthy-life::after{
+    content: "August 25, 2021";
+    position: absolute;
+    top: 8%;
+    left: 86%;
+    transform: rotate(90deg);
+}
+.Blog .About .Healthy-life h2{
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.Blog .About .Healthy-life >p{
+    font-size: 10px;
+    margin-bottom: 15px;
+}
+.Design-Better .item1{
+    display: flex;
+    gap: 4px;
+}
+.Design-Better .item1 p{
+    font-size: 20px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Design-Better .item1 p:hover{
+    color: #EEEEEE;
+}
+.Design-Better .item1 span{
+    font-size: 26px;
+    margin-top: 3px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Design-Better .item1 span:hover{
+    transform: translateX(10px);
+}
+.Brand-Look .item2{
+    display: flex;
+    gap: 4px;
+}
+.Brand-Look .item2 p{
+    font-size: 20px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Brand-Look .item2 p:hover{
+    color: #EEEEEE;
+}
+.Brand-Look .item2 span{
+    font-size: 26px;
+    margin-top: 3px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Brand-Look .item2 span:hover{
+    transform: translateX(10px);
+}
+.Brand-Look .item1 p{
+    font-size: 20px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Brand-Look .item1 p:hover{
+    color: #EEEEEE;
+}
+.Healthy-life .item3{
+    display: flex;
+    gap: 4px;
+}
+.Healthy-life .item3 p{
+    font-size: 20px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Healthy-life .item3 p:hover{
+    color: #EEEEEE;
+}
+.Healthy-life .item3 span{
+    font-size: 26px;
+    margin-top: 3px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Healthy-life .item3 span:hover{
+    transform: translateX(10px);
+}
+.Healthy-life .item3 p{
+    font-size: 20px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.Healthy-life .item3 p:hover{
+    color: #EEEEEE;
+}
+.Blog2{
+    display: flex;
+    justify-content: space-between;
+    height: 330px;
+    align-items: center;
+    margin-bottom: 50px;
+    padding: 30px;
+}
+.Blog2 .icon1 i{
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+.Blog2 .icon1 h2{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.Blog2 .icon1 p{
+    font-size: 20px;
+}
+.Blog2 .icon2{
+    align-self: flex-end;
+}
+.Blog2 .icon2 i{
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+.Blog2 .icon2 h2{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.Blog2 .icon2 p{
+    font-size:20px;
+}
+.Blog2 .icon3 i{
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+.Blog2 .icon3 h2{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.Blog2 .icon3 p{
+    font-size: 20px;
+}
+.Blog2 .icon4{
+    align-self: flex-end;
+}
+.Blog2 .icon4 i{
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+.Blog2 .icon4 h2{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.Blog2 .icon4 p{
+    font-size:20px;
+}
+.New-releases{
+    background-image: url(../image/back-1134x680.jpg);
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.New-releases .overlay-2{
+    background-color: rgba(182, 37, 25, 0.7);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    padding: 60px;
+}
+.image-sport2 img{
+    width: 100%;
+    height: 100%;
+}
+.overlay-2 .details-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+.overlay-2 .details-2 .text3{
+    margin: 0 0 10px 60px;
+
+}
+.overlay-2 .details-2 .text3 h2{
+    font-size: 30px;
+}
+.details-2 .favorite{
+    width: 57%;
+    transform: translateX(14%);
+    font-size: 17px;
+}
+.details-2 .favorite .text4{
+    display: flex;
+    gap: 20px;
+}
+.details-2 .favorite .text5{
+    display: flex;
+    gap: 2px;
+    transform: translateX(13%);
+    margin-top: 25px;
+    font-size: 15px;
+}
+.details-2 .favorite .text5 h2{
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.details-2 .favorite .text5 h2:hover{
+    color: rgba(219, 219, 219, 0.1);
+}
+.details-2 .favorite .text5 span{
+    transition: 0.3s all;
+    cursor: pointer;
+    font-size: 25px;
+    margin-top: 3px;
+}
+.details-2 .favorite .text5 span:hover{
+    transform: translateX(20px);
+}
+.cateogry{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+.cateogry-left h1{
+    margin-bottom: 5px;
+}
+.category1 p{
+    margin-bottom: 5px;
+}
+.category1 .br1{
+    background-color: black;
+    width: 95%;
+    height: 6px;
+    margin-bottom: 8px;
+    border-radius: 2px;
+}
+.category2 p{
+    margin-bottom: 5px;
+}
+.category2 .br2{
+    background-color: black;
+    width: 90%;
+    height: 6px;
+    margin-bottom: 8px;
+    border-radius: 2px;
+}
+.category3 p{
+    margin-bottom: 5px;
+}
+.category3 .br3{
+    background-color: black;
+    width: 85%;
+    height: 6px;
+    margin-bottom: 8px;
+    border-radius: 2px;
+}
+.cateogry hr{
+    margin-bottom: 6px;
+}
+
+.cateogry-right img{
+    width: 100%;
+    height: 100%;
+}
+.product-overview{
+    height: 400px;
+    background-color: #1D1D1F;
+    color: white;
+    padding: 70px;
+}
+.product-overview .logo2{
+    display: flex; 
+    margin-bottom: 20px;
+}
+.product-overview .logo2 p{
+    margin: 30px 0 0 20px;
+    font-size: 18px;
+}
+.product-overview h2{
+    font-size: 36px;
+    width: 35%;
+    margin-bottom: 20px;
+}
+.product-overview p{
+    font-size: 20px;
+    color: #B2B2B2;
+    width: 50%;
+    margin-bottom: 10px;
+}
+.product-overview .btn2{
+    background-color: #fff;
+    color: black;
+    width: 150px;
+    text-align: center;
+    padding: 12px;
+    transition: 0.3s all;
+    cursor: pointer;
+}
+.product-overview .btn2:hover{
+    background-color: rgba(219, 219, 219, 0.1);
+}
+.product-overview .logo2 img{
+    width: 80px;
+}
+.footer{
+    background-color: #000;
+    height: 50px;
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+}
+@media screen and (max-width: 768px){
+  header{
+    height: auto;
+  }
+
+  header .container{
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+  .container .logo{
+    display: flex;
+    justify-content: center;
+  }
+
+  .container .logo img{
+    width: 120px;
+    margin: 0;
+  }
+
+  .container .item ul{
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+  }
+
+  .container .item ul li{
+    width: 100%;
+    height: 50px;
+    font-size: 14px;
+  }
+
+  .container .item ul li::before{
+    display: none;
+  }
+  .container .icons{
+    margin: 10px 0 0;
+    justify-content: center;
+  }
+  .content{
+    flex-direction: column;
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .content .text{
+    width: 100%;
+  }
+
+  .content h1{
+    width: 100%;
+    font-size: 30px;
+  }
+
+  .content h3{
+    width: 100%;
+  }
+
+  .content .btn{
+    width: 180px;
+    margin: 20px auto 0;
+  }
+  .shoes img{
+    width: 90%;
+  }
+
+  .Arrow-l,
+  .Arrow-r{
+    display: none;
+  }
+  .style{
+    padding: 20px;
+    text-align: center;
+  }
+  .sport{
+    height: auto;
+  }
+  .style-list{
+    display: flex;
+    flex-direction: column;
+  }
+  .shoes1 img,
+  .shoes2 img,
+  .shoes3 img{
+    width: 60%;
+  }
+  .shoes1 ,
+  .shoes2 ,
+  .shoes3 {
+    text-align: center;
+  }
+  .overlay,
+  .overlay-2{
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+  .text2{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0 !important;
+   }
+  .text3{
+    margin-top: 15px;
+  }
+  .details,
+  .details-2{
+    text-align: center;
+    align-items: center;
+  }
+
+  .details .favorite,
+  .details-2 .favorite{
+    width: 100%;
+    transform: none;
+  }
+  .type{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .type img{
+    width: 150px;
+  }
+  .Blog{
+    padding: 20px;
+    text-align: center;
+  }
+
+  .Blog .About{
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .Blog .About div::after{
+    display: none;
+  }
+
+  .Blog2{
+    flex-direction: column;
+    gap: 30px;
+    height: auto;
+    text-align: center;
+  }
+  .item1,
+  .item2,
+  .item3{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .Blog2 .icon2,
+  .Blog2 .icon4{
+    align-self: center;
+  }
+  .New-releases{
+    height: auto;
+  }
+  .details-2 .text3{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0 !important
+  }
+  .favorite .text4 h3{
+    margin-top: 5px;
+  }
+  .product-overview{
+    height: auto;
+    padding: 40px 20px;
+  }
+  .category-right{
+    text-align: center;
+  }
+  .category-right img{
+    width: 60%;
+  }
+
+  .product-overview h2,
+  .product-overview p{
+    width: 100%;
+  }
+  .footer{
+    height: auto;
+    padding: 20px;
+  }
+}
+@media screen and (min-width:769px) and (max-width:1024px){
+    .container .logo img{
+        width: 30px;
+    }
+   .container .item ul li:before{
+    display: none;
+   }
+   .content .text{
+    width: 60%;
+}
+.content img{
+    width: 300px;
+}
+.content .text{
+    font-size: 15px;
+}
+.content .btn{
+    width: 200px;
+}
+.style-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.New-releases .text4 p{
+    width: 350px;
+}
+ .shoes1 img,
+  .shoes2 img,
+  .shoes3 img{
+    width: 300px;
+  }
+  .details .favorite{
+    width: 65%;
+    transform: translateX(14%);
+    font-size: 17px;
+}
+.type{
+    display: flex;
+    flex-wrap: wrap;
+}
+.Blog .About{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.Blog .About img{
+    width: 200px;
+}
+.Blog .About .Design-Better::after,
+.Blog .About .Brand-Look::after,
+.Blog .About .Healthy-life::after{
+    display: none;
+}
+.cateogry .category-right img{
+    width: 400px;
+}
+.product-overview{
+    height: auto;
+}
+}
